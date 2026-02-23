@@ -1,0 +1,20 @@
+# chiedere in input una stringa (con minuscole o maiuscole)
+# stampare solo le vocali
+# esempio:
+
+# inserisci stringa: CiAonE
+# il programma stampa:
+# i
+# A
+# o
+# E
+
+# chiedi la stringa all'utente
+testo= input("Inserisci una stringa: ")
+
+vocali = "aeiouAEIOU"
+
+# controlliamo ogni carattere
+for lettera in testo:
+    if lettera in vocali:
+        print(lettera)
